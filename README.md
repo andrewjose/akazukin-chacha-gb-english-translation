@@ -19,6 +19,14 @@ This repository holds **tools, English text and documentation only**. It contain
 - Original-game bug fixed: Riiya's reply to Shiine (dlg_172) plays instead of a teacher's line.
 - ROM expanded to 512 KB (MBC1).
 
+## New in v0.2-test (source only, not released yet)
+The two hidden Diary Spells can be typed in English, the last Japanese ending lettering is translated, and the title
+logo's colours are right on Super Game Boy. See the [changelog](CHANGELOG.md). It is built by patching the v0.1 build:
+```
+python3 -I tools/v02/build_release.py --rom build/chacha_en.gb --bps build/chacha_en.bps     # -> build/v02/
+```
+Result: CRC32 `FB5F3B1C`, MD5 `2746852267fe4c56f57811e3a5b28286`.
+
 ## Patch
 Patches are published as release assets (BPS). Required source ROM:
 `Akazukin Chacha (Japan) (SGB Enhanced).gb` - 262,144 bytes, CRC32 `898609B4`,
@@ -59,13 +67,15 @@ sheets. Details: [engine notes](docs/technical/engine-notes.md), [UI notes](docs
 | `tools/re/` | text table (`chacha.tbl`), string extractor, LZ codec, SM83 disassembler, free-space map |
 | `tools/engine/` | VWF engine (`src/vwf.asm`), hand-drawn font (`fontdef.py`), encoder/line breaker/inserter (`build.py`) |
 | `tools/ui/` | UI layer (`src/ui.asm`, `build_ui.py`), label renderer, picture/sign/stamp/SGB border editors |
+| `tools/v02/` | v0.2-test: checked patch of the v0.1 build, BPS composer |
 | `tools/common/` | path settings, BPS writer |
 
 ## Documentation
 - [Plain-language overview](docs/overview.md)
 - [Engineer-level explanation](docs/engineer.md)
 - Deep technical: [reverse engineering](docs/technical/re-notes.md), [engine/VWF](docs/technical/engine-notes.md),
-  [UI layer and graphics](docs/technical/ui-notes.md)
+  [UI layer and graphics](docs/technical/ui-notes.md),
+  [v0.2 notes](docs/technical/v02-notes.md)
 - Translation: [glossary](docs/glossary.md), [style guide](docs/STYLE.md), [editor report](docs/edit-report.md),
   [bug fixes](docs/bugfixes.md)
 - Testing: [playtest coverage](docs/playtest-coverage.md)

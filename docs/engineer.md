@@ -43,3 +43,19 @@ table (offsets, pointer slots, field sizes), the frame/heart tiles of the menu f
 and signs (decompressed from the ROM, re-lettered, recompressed) and the SGB border. The build is
 deterministic, so the same inputs always give the same output MD5, which is how the published build is
 checked.
+
+## v0.2-test: patching a build without its source
+The Japanese ROM was not on hand, so v0.2 is a binary patch of our own v0.1 output: a script (`tools/v02`)
+checks the input's hash and every byte it is about to replace, edits in place, and fixes the two header checksums.
+- **Hidden spells** are 12-byte constants in bank 0 that the password screen compares against. Each byte is an index
+  into a character table, so changing the secret word is a data edit, no code.
+- **Pictures** are compressed tile sheets plus a grid saying which 8x8 tile goes where. The same tile can appear in
+  many cells (string interning, in software terms): the one tile that drew a Japanese "ha" four times now draws "HA",
+  giving HAHAHAHA for free. Each recompressed picture must fit the slot the old one occupied; the script asserts it.
+  The Holy Cup scene needed more tiles than its old lettering used in the right places, so three tiles freed by erasing
+  Japanese were re-pointed in the grid. Lettering that overlapped hair was erased and a few hair pixels redrawn by hand.
+- **Dialogue** reuses the original build's line breaker, after checking it reproduces v0.1's bytes exactly. One
+  message grew, so it moved to free space and its entry in the pointer table was updated.
+- **Release patch.** A BPS patch is a list of "copy from the original" and "insert these bytes" operations. We kept
+  v0.1's list and turned only the changed bytes into inserts, so the Japanese ROM is not needed to produce it.
+  Trade-off: it could not be applied to the real Japanese ROM here, only proven from the v0.1 patch's contents.

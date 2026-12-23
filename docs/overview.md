@@ -15,3 +15,12 @@ What you'll notice: text uses a narrow, book-like font so each box holds full se
 labels are drawn as whole words. The Diary Spell uses letters and symbols instead of kana, and avoids
 look-alikes (0/O, 1/I). One bug from the original game is fixed: when Riiya leads with Shiine,
 Riiya now answers "I'm not a dog! I'm a WOLF!" instead of a teacher's line playing by mistake.
+
+## New in v0.2-test
+- The game has two secret "Diary Spells" you can type on the Continue screen. They were still in Japanese, which
+  made them impossible to guess. They are now `SECRETMAZE!!` and `REDHAIRMAGIC` (spoiler!), and the rumour about
+  the maze now tells you the words.
+- Three ending pictures got English lettering: the "Great Work Party!" banner, the teachers' laughter, and the
+  shaking scene in the Holy Cup ending ("Shake!" and "Rascaal!").
+- On a Super Game Boy the title no longer shows the end of "Akazukin" in the wrong colour.
+- Two awkward line breaks are gone.
