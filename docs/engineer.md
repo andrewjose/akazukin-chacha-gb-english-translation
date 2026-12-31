@@ -44,7 +44,7 @@ and signs (decompressed from the ROM, re-lettered, recompressed) and the SGB bor
 deterministic, so the same inputs always give the same output MD5, which is how the published build is
 checked.
 
-## v0.2-test: patching a build without its source
+## v0.2: patching a build without its source
 The Japanese ROM was not on hand, so v0.2 is a binary patch of our own v0.1 output: a script (`tools/v02`)
 checks the input's hash and every byte it is about to replace, edits in place, and fixes the two header checksums.
 - **Hidden spells** are 12-byte constants in bank 0 that the password screen compares against. Each byte is an index

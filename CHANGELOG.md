@@ -1,5 +1,6 @@
 # Changelog
-## v0.2-test (2026-12-22, not released) - hidden spells and ending art
+## v0.2 (2026-12-30) - hidden spells and ending art
+Same ROM as the v0.2-test build of 2026-12-22.
 - The two hidden Diary Spells are now typeable English: SECRETMAZE!! and REDHAIRMAGIC (they were still Japanese
   values, so nobody could have worked them out). The maze rumour now words it "a SECRET MAZE!!".
 - Party banner in the secret maze ending: "Great Work Party!".

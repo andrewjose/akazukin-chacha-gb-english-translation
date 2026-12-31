@@ -7,7 +7,7 @@ in [docs/glossary.md](docs/glossary.md).
 
 This repository holds **tools, English text and documentation only**. It contains no ROM and no game data.
 
-## Features (v0.1)
+## Features
 - All 1,316 dialogue messages and 163 names/UI strings translated, with one editor pass for names, speakers and voices.
 - Variable-width font in every dialogue box, balanced line breaking measured at build time; the two-box ending scenes
   keep both texts on screen.
@@ -19,13 +19,14 @@ This repository holds **tools, English text and documentation only**. It contain
 - Original-game bug fixed: Riiya's reply to Shiine (dlg_172) plays instead of a teacher's line.
 - ROM expanded to 512 KB (MBC1).
 
-## New in v0.2-test (source only, not released yet)
+## New in v0.2
 The two hidden Diary Spells can be typed in English, the last Japanese ending lettering is translated, and the title
 logo's colours are right on Super Game Boy. See the [changelog](CHANGELOG.md). It is built by patching the v0.1 build:
 ```
 python3 -I tools/v02/build_release.py --rom build/chacha_en.gb --bps build/chacha_en.bps     # -> build/v02/
 ```
-Result: CRC32 `FB5F3B1C`, MD5 `2746852267fe4c56f57811e3a5b28286`.
+Result: CRC32 `FB5F3B1C`, MD5 `2746852267fe4c56f57811e3a5b28286`. The v0.2 patch applies to the original Japanese ROM (not to a v0.1 ROM).
+It was composed from the v0.1 patch and has not been applied to a real copy of that ROM yet.
 
 ## Patch
 Patches are published as release assets (BPS). Required source ROM:
@@ -67,7 +68,7 @@ sheets. Details: [engine notes](docs/technical/engine-notes.md), [UI notes](docs
 | `tools/re/` | text table (`chacha.tbl`), string extractor, LZ codec, SM83 disassembler, free-space map |
 | `tools/engine/` | VWF engine (`src/vwf.asm`), hand-drawn font (`fontdef.py`), encoder/line breaker/inserter (`build.py`) |
 | `tools/ui/` | UI layer (`src/ui.asm`, `build_ui.py`), label renderer, picture/sign/stamp/SGB border editors |
-| `tools/v02/` | v0.2-test: checked patch of the v0.1 build, BPS composer |
+| `tools/v02/` | v0.2: checked patch of the v0.1 build, BPS composer |
 | `tools/common/` | path settings, BPS writer |
 
 ## Documentation
@@ -82,8 +83,9 @@ sheets. Details: [engine notes](docs/technical/engine-notes.md), [UI notes](docs
 - [Changelog](CHANGELOG.md)
 
 ## Status
-Emulator-tested only (headless PyBoy, three playtest rounds). Not yet tested on real hardware or a flash cart, and
-the SGB border has not been seen on an SGB-capable emulator. Passwords from the Japanese version do not map to the
+Emulator-tested only (headless PyBoy; the title screen also in mGBA's Super Game Boy mode). Not yet tested on real
+hardware or a flash cart, the secret maze has not been walked through, and endings were reached by forcing the
+game state rather than by normal play. Passwords from the Japanese version do not map to the
 English letters.
 
 ## Credits

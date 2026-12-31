@@ -16,7 +16,7 @@ labels are drawn as whole words. The Diary Spell uses letters and symbols instea
 look-alikes (0/O, 1/I). One bug from the original game is fixed: when Riiya leads with Shiine,
 Riiya now answers "I'm not a dog! I'm a WOLF!" instead of a teacher's line playing by mistake.
 
-## New in v0.2-test
+## New in v0.2
 - The game has two secret "Diary Spells" you can type on the Continue screen. They were still in Japanese, which
   made them impossible to guess. They are now `SECRETMAZE!!` and `REDHAIRMAGIC` (spoiler!), and the rumour about
   the maze now tells you the words.
