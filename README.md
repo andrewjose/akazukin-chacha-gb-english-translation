@@ -26,7 +26,7 @@ logo's colours are right on Super Game Boy. See the [changelog](CHANGELOG.md). I
 python3 -I tools/v02/build_release.py --rom build/chacha_en.gb --bps build/chacha_en.bps     # -> build/v02/
 ```
 Result: CRC32 `FB5F3B1C`, MD5 `2746852267fe4c56f57811e3a5b28286`. The v0.2 patch applies to the original Japanese ROM (not to a v0.1 ROM).
-It was composed from the v0.1 patch and has not been applied to a real copy of that ROM yet.
+It was composed from the v0.1 patch and checked by applying it to a clean copy of that ROM.
 
 ## Patch
 Patches are published as release assets (BPS). Required source ROM:

@@ -27,7 +27,7 @@ tools/v02/steps.py.
 ## BPS without the source
 Each v0.1 action is kept. Output bytes that changed become TargetRead literals (TargetCopy bytes are checked
 against the new target). Checked: every SourceRead/SourceCopy byte is one whose value the v0.1 patch fixes, and
-applying to two sources with all other bytes random gives the v0.2 ROM both times. Not applied to the real ROM.
+applying to two sources with all other bytes random gives the v0.2 ROM both times. Applied to a clean real ROM on 2026-12-30: result matches.
 
 ## Verification
 Forced on-screen sweep of all 1,369 message IDs: 0 garbage tiles, 0 missing text; only 15C, 1BD, 3C1 render
@@ -40,4 +40,4 @@ the previous v0.2-test (MD5 e253f11a9cec107fe4d60de6448ee43a). Quest 0 ending vi
 The first plan had 32 px "Rascaal!" / 26 px "Shake!" (regular weight); bold is 40 / 32 px and fits by moving tile B5 to (5,16).
 
 ## Open
-Nothing Japanese known to be left. Not tested: real hardware, BPS on the real Japanese ROM, the secret maze on foot.
+Nothing Japanese known to be left. Not tested: real hardware, the secret maze on foot.

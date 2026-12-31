@@ -58,4 +58,4 @@ checks the input's hash and every byte it is about to replace, edits in place, a
   message grew, so it moved to free space and its entry in the pointer table was updated.
 - **Release patch.** A BPS patch is a list of "copy from the original" and "insert these bytes" operations. We kept
   v0.1's list and turned only the changed bytes into inserts, so the Japanese ROM is not needed to produce it.
-  Trade-off: it could not be applied to the real Japanese ROM here, only proven from the v0.1 patch's contents.
+  It was first proven from the v0.1 patch's contents, then applied to the real Japanese ROM on 2026-12-30 with a matching result.
